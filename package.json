@@ -1,0 +1,14 @@
+{
+  "name": "ecm-mongodb",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^4.22.2",
+    "mongodb": "^5.9.2"
+  }
+}
